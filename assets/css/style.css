@@ -373,3 +373,17 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* ---------- 404 ---------- */
 .notfound { min-height: 60vh; display: flex; flex-direction: column; justify-content: center; gap: var(--space-l); }
 @media (max-width: 760px) { [data-collapse] { grid-template-columns: 1fr !important; gap: var(--space-l) !important; } }
+
+/* ---------- Line-drawing screens (stand-ins for real product screens) ---------- */
+.screen-sketch { display: block; width: 100%; background: var(--color-paper); border-radius: 8px; }
+.screen-card .screen-sketch { height: calc(100% - 18px); object-fit: cover; object-position: left top; }
+.tablet .screen-sketch { height: auto; aspect-ratio: 16 / 10; border-radius: 12px; }
+.sketch-frame { position: relative; background: var(--color-grey-200); border-radius: 20px; padding: clamp(12px, 2vw, 28px); display: grid; place-items: center; overflow: hidden; }
+.sketch-frame img { width: 100%; height: auto; background: var(--color-paper); border-radius: 12px; padding: clamp(6px, 1vw, 14px); }
+.sketch-frame.wide { padding: clamp(20px, 4vw, 64px) clamp(20px, 4vw, 64px) clamp(44px, 5vw, 72px); }
+.sketch-frame.wide img { max-width: 1000px; }
+.sketch-frame.wide .label { position: absolute; left: 20px; bottom: 14px; color: var(--color-grey-600); }
+.sketch-frame.card-cover { aspect-ratio: 1 / .82; padding: 14px; place-items: start center; }
+.sketch-frame.card-cover .big-num { position: absolute; right: 14px; bottom: -6px; font-family: var(--font-serif); font-style: italic; font-size: clamp(80px, 8vw, 120px); line-height: 1; color: var(--color-signal); letter-spacing: -0.03em; }
+.project-row .thumb.sketch-frame { aspect-ratio: 16 / 10; padding: 10px; border-radius: 16px; }
+.project-row .thumb.sketch-frame img { padding: 6px; border-radius: 10px; }

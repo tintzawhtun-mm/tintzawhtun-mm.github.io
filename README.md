@@ -20,13 +20,14 @@ Plain HTML, CSS and a little JavaScript. No build step: edit a file, commit, and
 | About and contact | `about.html` |
 | Playground | `playground.html` |
 | One-line drawing (used instead of a photo) | `assets/img/tint-one-line.svg` |
+| Line drawings of screens (used instead of real product screens) | `assets/img/sketches/` |
 
 ## Filling in placeholders
 
 Anything not written yet shows on the site as **[Placeholder: …]** in grey, so nothing invented goes live. Search the project for `Placeholder` to find them all.
 
 - **Contact links and CV:** fill in `SITE.email`, `SITE.linkedin`, `SITE.social` and `SITE.cv` in `assets/js/site.js`. Put a CV PDF in `assets/` and point `SITE.cv.href` to it (for example `/assets/cv/tint-cv.pdf`).
-- **Images:** put pictures in `assets/img/` and replace a placeholder box with `<img src="/assets/img/your-file.jpg" alt="what it shows">`. Product screens are placeholders until you confirm you can show them publicly.
+- **Images:** put pictures in `assets/img/` and replace a placeholder box with `<img src="/assets/img/your-file.jpg" alt="what it shows">`. Product screens are shown as simple line drawings in `assets/img/sketches/`, not real Galaxy Software screens.
 - **Change a color everywhere:** edit its value in `assets/css/tokens.css`.
 
 ## Preview on your computer
