@@ -1,0 +1,53 @@
+/* ==========================================================
+   Design tokens — mirror of the Figma variables in
+   "Grand Portfolio" › collection "Portfolio · E2 Signal".
+   Change a value here and the whole site follows.
+   ========================================================== */
+
+:root {
+  /* Colors (Figma: color/*) */
+  --color-ink: #111111;
+  --color-ink-raised: #1d1d1c;
+  --color-paper: #f2f2ef;
+  --color-grey-100: #e6e6e2;
+  --color-grey-200: #c9c9c4;
+  --color-grey-300: #a9a9a4;
+  --color-grey-600: #5e5e5a;
+  --color-signal: #e5202e;
+  --color-ok: #2dbe60;
+
+  /* Spacing (Figma: space/*) */
+  --space-xs: 8px;
+  --space-s: 16px;
+  --space-m: 24px;
+  --space-l: 40px;
+  --space-xl: 64px;
+  --space-xxl: 120px;
+
+  /* Radius (Figma: radius/*) */
+  --radius-tile: 28px;
+  --radius-chip: 999px;
+
+  /* Font families (Figma text styles) */
+  --font-display: "Bricolage Grotesque", "Arial Black", system-ui, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-sans: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+
+  /* Type scale. Desktop size is the Figma value; mobile size is the
+     Figma "Mobile/*" value. clamp() scales between them. */
+  --fs-display-xl: clamp(58px, 11.8vw, 170px);   /* Display/XL 170 · Mobile/Display 58 */
+  --fs-display-italic: clamp(64px, 13.2vw, 190px); /* Display/Italic 190 · Mobile 64 */
+  --fs-h1: clamp(40px, 6.7vw, 96px);              /* Heading/H1 96 · Mobile/H1 40 */
+  --fs-h2: clamp(34px, 3.9vw, 56px);              /* Heading/H2 56 */
+  --fs-h2-italic: clamp(40px, 4.45vw, 64px);      /* Heading/H2 Italic 64 · Mobile 40 */
+  --fs-h3: clamp(22px, 1.95vw, 28px);             /* Heading/H3 28 · Mobile/H3 22 */
+  --fs-body-l: clamp(18px, 1.55vw, 22px);         /* Body/L 22 */
+  --fs-body-m: 18px;                               /* Body/M */
+  --fs-body-s: 15px;                               /* Body/S */
+  --fs-label: 12px;                                /* Label/Mono */
+  --fs-label-l: 14px;                              /* Label/Mono L */
+
+  --page-max: 1440px;
+  --page-pad: clamp(20px, 4.4vw, 64px);
+}
