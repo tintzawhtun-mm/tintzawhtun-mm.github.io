@@ -68,7 +68,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .on-paper .ph-box, .on-grey .ph-box { border-color: var(--color-grey-300); color: var(--color-grey-600); background: rgba(0,0,0,.02); }
 
 /* Section head: "Selected work  01 — 05" */
-.section-head { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .3em; row-gap: 0; }
+.section-head { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: clamp(10px, 1.4vw, 20px); row-gap: 0; }
 .section-head .h2-italic { color: var(--color-signal); }
 .kicker { display: block; margin-bottom: var(--space-s); }
 
@@ -149,7 +149,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .availability { display: inline-flex; align-items: center; gap: 8px; font-family: var(--font-mono); font-size: 12px; }
 .availability::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--color-ok); }
 .tile-featured { grid-row: span 2; background: var(--color-ink-raised); display: flex; flex-direction: column; justify-content: space-between; min-height: 420px; }
-.tile-featured .chip { border: 0; background: var(--color-paper); color: var(--color-ink); padding: 6px 12px; font-size: 11px; }
+.tile-featured .chip { align-self: flex-start; border: 0; background: var(--color-paper); color: var(--color-ink); padding: 6px 12px; font-size: 11px; }
 .tile-featured .round-arrow { position: absolute; top: 20px; right: 20px; }
 .screen-stage { position: relative; height: 220px; margin: 12px 0; }
 .screen-card { position: absolute; width: 62%; aspect-ratio: 5/3.2; border-radius: 14px; padding: 8px; box-shadow: 0 20px 40px rgba(0,0,0,.35); }
@@ -171,6 +171,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   font-family: var(--font-display); font-weight: 800; font-size: 19px; line-height: 1; letter-spacing: -0.02em;
   transform: rotate(-12deg); transition: transform .2s ease;
 }
+.sticker span { display: block; }
 .sticker:hover { transform: rotate(0deg) scale(1.05); }
 .round-arrow { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--color-signal); color: var(--color-paper); font-family: var(--font-mono); font-size: 18px; }
 
