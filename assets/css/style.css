@@ -333,6 +333,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .portrait-tile img { width: 86%; margin: 0 auto 18px; }
 .about-hero .h2-italic { color: var(--color-signal); margin-top: 18px; }
 .about-hero p { margin-top: var(--space-m); color: var(--color-grey-200); max-width: 640px; }
+.about-hero .portrait-tile .avatar-caption { color: var(--color-ink); margin-top: 0; max-width: none; }
 @media (max-width: 900px) { .about-hero { grid-template-columns: 1fr; } .portrait-tile { max-width: 380px; } }
 .timeline { margin-top: var(--space-xl); }
 .timeline li { display: grid; grid-template-columns: 300px 1fr 1fr; gap: var(--space-l); padding-block: 36px; border-top: 1px solid var(--color-grey-200); }
